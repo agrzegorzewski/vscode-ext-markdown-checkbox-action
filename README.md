@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="https://raw.githubusercontent.com/agrzegorzewski/vscode-ext-markdown-checkbox-action/main/res/vsc_md_ext_logo.png" alt="Markdown Checkbox Action logo" width="128">
+</p>
+
 # Markdown Checkbox Action
 
 Adds code actions for toggling Markdown task-list checkboxes.
