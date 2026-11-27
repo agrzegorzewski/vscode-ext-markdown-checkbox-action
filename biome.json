@@ -1,0 +1,84 @@
+{
+    "$schema": "https://biomejs.dev/schemas/2.6.8/schema.json",
+    "files": {
+        "ignoreUnknown": false
+    },
+    "formatter": {
+        "enabled": true,
+        "indentStyle": "space",
+        "indentWidth": 4,
+        "useEditorconfig": true
+    },
+    "linter": {
+        "enabled": true,
+        "rules": {
+            "preset": "none",
+            "style": {
+                "useBlockStatements": "warn",
+                "useNamingConvention": {
+                    "level": "warn",
+                    "options": {
+                        "strictCase": false,
+                        "requireAscii": false,
+                        "conventions": [
+                            {
+                                "selector": {
+                                    "kind": "importNamespace"
+                                },
+                                "formats": [
+                                    "camelCase",
+                                    "PascalCase"
+                                ]
+                            },
+                            {
+                                "selector": {
+                                    "kind": "importAlias"
+                                },
+                                "formats": [
+                                    "camelCase",
+                                    "PascalCase"
+                                ]
+                            }
+                        ]
+                    }
+                },
+                "useThrowOnlyError": "warn"
+            },
+            "suspicious": {
+                "noDoubleEquals": {
+                    "level": "warn",
+                    "options": {
+                        "ignoreNull": false
+                    }
+                }
+            }
+        }
+    },
+    "javascript": {
+        "formatter": {
+            "trailingCommas": "all",
+            "semicolons": "always",
+            "arrowParentheses": "always",
+            "indentStyle": "space",
+            "indentWidth": 4,
+            "lineWidth": 80,
+            "quoteStyle": "double"
+        },
+        "globals": []
+    },
+    "overrides": [
+        {
+            "includes": [
+                "**/*.ts"
+            ]
+        }
+    ],
+    "assist": {
+        "enabled": true,
+        "actions": {
+            "source": {
+                "organizeImports": "on"
+            }
+        }
+    }
+}
